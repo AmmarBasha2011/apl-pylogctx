@@ -1,0 +1,20 @@
+{
+  "name": "pylogctx",
+  "package": "pylogctx",
+  "version": "1.0.0",
+  "title": "مكتبة pylogctx للغة APL",
+  "description": "مكتبة pylogctx للغة APL. كلمات عربية للغة APL تلف حزمة pylogctx.",
+  "entry": "pylogctx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pylogctx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylogctx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylogctx"
+}
